@@ -165,7 +165,7 @@ const App: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen bg-[#fffdf7] text-black flex flex-col items-center py-10 px-4 sm:px-6">
+    <div className="min-h-screen bg-[#fffdf7] text-black flex flex-col items-center px-3 py-5 sm:px-6 sm:py-10">
       {/* Top Branding Section */}
       <header className="flex flex-col items-center text-center max-w-xl mb-6">
 

@@ -88,7 +88,7 @@ export const MailboxHeader: React.FC<MailboxHeaderProps> = ({
               </div>
               <div
                 title={mailbox.address}
-                className="font-mono text-base sm:text-lg font-black text-black truncate select-all"
+                className="font-mono text-base sm:text-lg font-black text-black [overflow-wrap:anywhere] select-all"
               >
                 {mailbox.address}
               </div>

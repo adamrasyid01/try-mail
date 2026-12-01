@@ -18,6 +18,28 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+.email-html-content {
+  overflow-x: auto;
+}
+
+.email-html-content :where(*) {
+  overflow-wrap: anywhere !important;
+  text-wrap-mode: wrap !important;
+}
+
+.email-html-content :where(div, p, blockquote, pre, img) {
+  min-width: 0 !important;
+  max-width: 100% !important;
+}
+
+.email-html-content pre {
+  white-space: pre-wrap !important;
+}
+
+.email-html-content img {
+  height: auto !important;
+}
+
 /* High-contrast Neubrutalist Selection Highlight */
 ::selection {
   background-color: #fde047;
